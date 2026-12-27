@@ -1,0 +1,19 @@
+# OS / editor artifacts
+.DS_Store
+*.swp
+*.swo
+*~
+*.bak
+
+# Never commit caches, logs, or private Noctalia state
+local/state/noctalia/clipboard/
+local/state/noctalia/notification_history*
+local/state/noctalia/plugin-cache/
+local/state/noctalia/plugins/
+local/state/noctalia/wallhaven/
+local/state/noctalia/recently_used.json
+local/state/noctalia/usage_counts.json
+
+# Never commit nirimod snapshot archives
+config/nirimod/backups/
+config/nirimod/baseline/

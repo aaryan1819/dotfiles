@@ -1,0 +1,6 @@
+[security_migrations]
+calendar_credentials_v1 = true
+
+[theme_templates]
+applied_builtin_ids = "gtk3 gtk4 kcolorscheme kitty niri qt umbriel"
+applied_community_ids = "antigravity discord fastfetch fzf obs sonora steam telegram vscode zapfast"

@@ -1,0 +1,182 @@
+config_version = 20
+
+[audio]
+colorize_icons = true
+
+[backdrop]
+enabled = true
+
+[bar.default]
+background_opacity = 0.2199999950826168
+center = [ "clock", "weather", "widget" ]
+concave_edge_corners = false
+contact_shadow = true
+end = [
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "notifications",
+    "clipboard",
+    "battery",
+    "control-center",
+    "session",
+    "bar_3"
+]
+font_family = "Cascadia Mono"
+font_weight = 600
+margin_ends = 0
+padding = 7
+radius = 0
+start = [ "launcher", "bar_2", "current", "workspaces", "tray", "media" ]
+thickness = 27
+widget_spacing = 12
+
+[battery]
+warning_threshold = 25
+
+[control_center]
+sidebar_section = "full"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[location]
+address = "Rajnandgaon"
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 768.0
+    cy = 718.4000244140625
+    output = "eDP-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugin_settings."ishan0121/wallpaper-deck"]
+wallhaven_sorting = "hot"
+
+[plugins]
+enabled = [
+    "thaer99ob/default-apps",
+    "ishan0121/wallpaper-deck",
+    "noctalia/bitwarden",
+    "vn1k/icons",
+    "noctalia/umbriel-companion",
+    "noctalia/timer"
+]
+
+[shell]
+avatar_path = "/home/aaryan/.face/images.jpg"
+corner_radius_scale = 0.800000011920929
+font_family = "Cascadia Mono NF"
+popup_shadows = false
+umbriel_audio_provider_enabled = true
+umbriel_overview_close_on_launch_enabled = true
+umbriel_overview_type_to_launch_enabled = true
+
+    [shell.animation]
+    speed = 0.5000000074505806
+
+    [shell.launcher]
+    app_grid = true
+
+    [shell.panel]
+    open_near_click_control_center = true
+
+    [shell.shadow]
+    alpha = 0.4999999888241291
+    direction = "center"
+
+    [shell.window_switcher]
+    style = "compact"
+
+[theme]
+builtin = "Tokyo-Night"
+community_palette = "Tokyo Night Moon"
+pure_black_dark = true
+source = "wallpaper"
+wallpaper_scheme = "faithful"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "kcolorscheme", "kitty", "niri", "qt", "umbriel" ]
+    community_ids = [ "antigravity", "sonora", "discord", "telegram", "zapfast", "vscode", "steam", "fastfetch", "obs", "fzf" ]
+
+[wallpaper.default]
+path = "/home/aaryan/Pictures/WallHaven/wallhaven-13mk9v.jpg"
+
+[wallpaper.last]
+path = "/home/aaryan/Pictures/WallHaven/wallhaven-13mk9v.jpg"
+
+[wallpaper.monitors.eDP-1]
+path = "/home/aaryan/Pictures/WallHaven/wallhaven-13mk9v.jpg"
+
+[widget.bar]
+type = "ishan0121/wallpaper-deck:bar"
+
+[widget.bar_2]
+type = "ishan0121/wallpaper-deck:bar"
+
+[widget.bar_3]
+type = "noctalia/umbriel-companion:bar"
+
+[widget.brightness]
+enabled = false
+
+[widget.clock]
+format = "{:%I:%M %p}"
+
+[widget.current]
+type = "thaer99ob/default-apps:current"
+
+[widget.media]
+capsule = true
+circular_album_art = true
+hide_artist = true
+hide_when_no_media = true
+max_length = 251
+title_scroll = "on_hover"
+
+[widget.network]
+show_label = false
+
+[widget.widget]
+type = "vn1k/icons:widget"
