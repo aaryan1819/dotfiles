@@ -28,7 +28,7 @@ scale = 1.25
 # Thicker borders and rounder corners
 [appearance]
 border_width = 2
-corner_radius = 8
+corner_radius = 0
 
 [appearance.blur]
 enabled = true

@@ -1,13 +1,11 @@
 config_version = 20
 
-[audio]
-colorize_icons = true
-
 [backdrop]
 enabled = true
 
 [bar.default]
-background_opacity = 0.2199999950826168
+background_opacity = 0.7699999827891588
+capsule_radius = 0
 center = [ "clock", "weather", "widget" ]
 concave_edge_corners = false
 contact_shadow = true
@@ -35,19 +33,39 @@ widget_spacing = 12
 [battery]
 warning_threshold = 25
 
+[bluetooth]
+connect_when_enabled = true
+
 [control_center]
 sidebar_section = "full"
 
 [desktop_widgets]
 schema_version = 2
-widget_order = []
+widget_order = [ "desktop-widget-0000000000000001" ]
 
     [desktop_widgets.grid]
     cell_size = 16
     major_interval = 4
     visible = true
 
-    [desktop_widgets.widget]
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 80.0
+    box_width = 480.0
+    cx = 768.0
+    cy = 776.0
+    output = "eDP-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "noctalia/lyrics:desktop"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        background = false
+        hide_when_no_media = true
+        line_count = 3
+
+[dock]
+background_opacity = 0.9999999776482582
 
 [location]
 address = "Rajnandgaon"
@@ -91,6 +109,12 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_unlock_hint = true
         show_weather = true
 
+[notification]
+background_opacity = 0.8499999810010195
+
+[osd]
+background_opacity = 0.8499999810010195
+
 [plugin_settings."ishan0121/wallpaper-deck"]
 wallhaven_sorting = "hot"
 
@@ -101,14 +125,18 @@ enabled = [
     "noctalia/bitwarden",
     "vn1k/icons",
     "noctalia/umbriel-companion",
-    "noctalia/timer"
+    "noctalia/timer",
+    "barrulus/umbriel-shaders",
+    "noctalia/lyrics"
 ]
 
 [shell]
 avatar_path = "/home/aaryan/.face/images.jpg"
-corner_radius_scale = 0.800000011920929
-font_family = "Cascadia Mono NF"
+corner_radius_scale = 0.0
+font_family = "Iosevka Extended"
 popup_shadows = false
+settings_window_translucent = true
+time_format = "{:%I:%M %p}"
 umbriel_audio_provider_enabled = true
 umbriel_overview_close_on_launch_enabled = true
 umbriel_overview_type_to_launch_enabled = true
@@ -134,7 +162,7 @@ builtin = "Tokyo-Night"
 community_palette = "Tokyo Night Moon"
 pure_black_dark = true
 source = "wallpaper"
-wallpaper_scheme = "faithful"
+wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "kcolorscheme", "kitty", "niri", "qt", "umbriel" ]
